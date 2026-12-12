@@ -1,11 +1,11 @@
 <div align="center">
 
-# Bot Seed
+# Bot Seed ✨
 
-![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?style=flat-square&logo=typescript&logoColor=white)
-![discord.js](https://img.shields.io/badge/discord.js-14-5865F2?style=flat-square&logo=discord&logoColor=white)
-![MIT](https://img.shields.io/badge/license-MIT-00e879?style=flat-square)
-![Mode](https://img.shields.io/badge/mode-clone--safe-39ff8c?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-205697?style=flat-square&logo=typescript&logoColor=white&labelColor=1a1a2e)
+![discord.js](https://img.shields.io/badge/discord.js-14-454bbb?style=flat-square&logo=discord&logoColor=white&labelColor=1a1a2e)
+![MIT](https://img.shields.io/badge/license-MIT-216b4d?style=flat-square&labelColor=1a1a2e)
+![Mode](https://img.shields.io/badge/mode-clone--safe-216b4d?style=flat-square&labelColor=1a1a2e)
 
 **They joined. You waved. Watchers stay out.** 👋
 
@@ -42,9 +42,17 @@ npm run bot
 | [`AGENTS.md`](AGENTS.md) | Thin agent map |
 | [`bot-seed.code-workspace`](bot-seed.code-workspace) | Open this folder (+ optional public siblings) |
 
-Sister public seeds: [agency](https://github.com/jenninexus/agency) · [voice-seed](https://github.com/jenninexus/voice-seed) · [theme-designer](https://github.com/jenninexus/theme-designer).
+## Works well with
 
-Do not submodule those. Copy hex and prose. Do not `@import` a theme kit.
+| Seed | Together |
+|---|---|
+| [Theme Designer](https://github.com/jenninexus/theme-designer) | Design your theme, then copy its accent color into the embed bar. |
+| [Voice Seed](https://github.com/jenninexus/voice-seed) | Write a greeting that sounds like your community. |
+| [Agency](https://github.com/jenninexus/agency) | Bring agent characters into your server. |
+
+See all seven on the [public seed network](https://github.com/jenninexus#public-seed-network). Each one works on its own.
+
+Copy the color or the words you need. Do not add those repos as submodules or `@import` a theme.
 
 ## What you get
 
@@ -71,11 +79,11 @@ MIT — use, fork, customize. See [`LICENSE`](LICENSE).
 
 <div align="center">
 
-If this starter helped you greet *your* server: ✨
+If you enjoyed this repo: ✨
 
-[Star this repo](https://github.com/jenninexus/bot-seed) · [Patreon](https://www.patreon.com/c/JenniNexus) · [PayPal](https://paypal.me/jenninexus)
+[Star this repo](https://github.com/jenninexus/bot-seed) · [Links](https://jenninexus.com/links) · [Patreon](https://www.patreon.com/c/JenniNexus) · [PayPal](https://paypal.me/jenninexus)
 
-Suggested tip **$3 or $5** — same as the other public seeds; it does not unlock extra files.
+Optional tip **$3 or $5**.
 
 Made with 💚 by [Jenni](https://github.com/jenninexus) at [Monofinity Studio](https://github.com/monofinitystudio)
 
