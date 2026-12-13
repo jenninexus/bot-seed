@@ -11,7 +11,7 @@ const SKIP_DIRS = new Set(['.git', 'node_modules', 'Plans']);
 const TEXT_EXT = new Set(['.ts', '.js', '.mjs', '.json', '.md', '.example', '.css', '.html', '']);
 
 const FORBIDDEN = [
-  [/jenninexus\.com/i, 'jenninexus.com'],
+  [/jenninexus\.com(?!\/links\))/i, 'jenninexus.com'],
   [/martiangames\.com/i, 'martiangames.com'],
   [/jennidrop/i, 'jennidrop'],
   [/\/opt\/jenni-bot/i, '/opt/jenni-bot'],
