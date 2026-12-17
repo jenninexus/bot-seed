@@ -24,6 +24,16 @@ cp .claude/commands/discord-ops.md.example .claude/commands/discord-ops.md
 # edit it: your commands, intents, deploy host. It is gitignored.
 ```
 
+## Discord ops — SSOT pointers (don't copy runbooks)
+
+| Need | SSOT (read there, don't duplicate here) |
+|---|---|
+| Gateway bot runtime/ops (live bots) | `jenni-bot/docs/GUIDE.md` · `martian-bot/docs/GUIDE.md` (this seed's example above is the starter shape) |
+| Discord tools/services (history export, analysis, credential profiles) | sys-admin `docs/DISCORD-SERVICES.md` + `scripts/discord/` (`export-channel.cjs`, `build-chat-history.cjs`) — bot repos supply only their token/permissions |
+
+Rule: this seed's example stays thin; anything brand- or network-specific
+belongs in the live bot's GUIDE or the sys-admin SSOT, and this file links out.
+
 - Claude Code reads `.claude/commands/<name>.md` directly.
 - Codex / Cursor / Grok / OpenCode adapters (`.codex/skills/`,
   `.agents/skills/`, `.opencode/commands/`) are **generated** from
