@@ -3,7 +3,9 @@ node_modules/
 content/greeting.md
 resources/assets.json
 resources/agency-profiles.json
-Plans/
+# Local plans (only Plans/README.md is tracked — see Plans/README.md)
+Plans/*
+!Plans/README.md
 dev-log-sego.yaml
 dev-chat.md
 *.log
@@ -13,3 +15,11 @@ Thumbs.db
 # Generated runtime skill wrappers (rebuilt per machine by sync-command-skills.ps1)
 .agents/
 .codex/
+.opencode/
+
+# Local workspace + commands: only .example versions are pushed
+*.code-workspace
+!.code-workspace.example
+.claude/commands/*.md
+!*.md.example
+.claude/settings*.json

@@ -40,7 +40,7 @@ npm run bot
 | [`docs/PRODUCT.md`](docs/PRODUCT.md) | Clone promise + tip |
 | [`docs/PUBLIC-LOCAL-SPLIT.md`](docs/PUBLIC-LOCAL-SPLIT.md) | What is tracked vs gitignored |
 | [`AGENTS.md`](AGENTS.md) | Thin agent map |
-| [`bot-seed.code-workspace`](bot-seed.code-workspace) | Open this folder (+ optional public siblings) |
+| [`bot-seed.code-workspace.example`](bot-seed.code-workspace.example) | Copy → `bot-seed.code-workspace` (gitignored) |
 
 ## Works well with
 

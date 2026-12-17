@@ -3,6 +3,36 @@
 Public Discord **Gateway** starter. Vendor-neutral. Do not copy live brand
 apps into this tree.
 
+## Start / wrap (every bot repo)
+
+- **Start** (`start`, `start-universal`): read this file **first**, then
+  `Plans/_active/`, then `docs/ROADMAP.md` if present. Never write a dev-log;
+  the old `dev-log-sego.yaml` is frozen history in `Plans/_archive/`.
+- **Wrap** (`wrap`, `wrap-universal`): move finished plans
+  `_active/` → `_complete/`, superseded ones → `_archive/`, update
+  `Plans/README.md` + ROADMAP, and leave at most one carryover in `_active/`.
+- Plans layout (all bot repos): `Plans/_active/` · `Plans/_complete/` ·
+  `Plans/_archive/` · `Plans/README.md`. Here `Plans/` is gitignored except
+  `README.md` (local plans stay local in the public seed).
+
+## Agent-command setup (`.claude/commands` → other agents)
+
+This seed ships **examples only** — only `.example` files are pushed:
+
+```bash
+cp .claude/commands/discord-ops.md.example .claude/commands/discord-ops.md
+# edit it: your commands, intents, deploy host. It is gitignored.
+```
+
+- Claude Code reads `.claude/commands/<name>.md` directly.
+- Codex / Cursor / Grok / OpenCode adapters (`.codex/skills/`,
+  `.agents/skills/`, `.opencode/commands/`) are **generated** from
+  `.claude/commands/*.md` by the studio sync tooling (`sync-all.ps1 -Project
+  <checkout>`, see `docs/GETTING-STARTED.md`) — never hand-edit them, and
+  they are gitignored here. A checkout that needs its own sync entry point
+  adds `scripts/sync-all.ps1`; the global sync prefers it when present.
+- Only `*.md.example` command files are tracked in this public repo.
+
 ## What this repo owns
 
 - Greeter copy contract (`content/greeting.md`)
@@ -10,7 +40,7 @@ apps into this tree.
 - Optional loft face catalogue (`resources/agency-profiles.json`)
 - Embed anatomy (`docs/STYLE-SPEC.md` + `profiles/discord-bot.example.json`)
 - Runtime: `src/lib/greeter.ts` + wave aggregate in `src/index.ts` + `/help` `/about` `/socials` + optional loft
-- Gateway runbook: [`.claude/commands/discord-ops.md`](.claude/commands/discord-ops.md)
+- Gateway runbook: [`.claude/commands/discord-ops.md.example`](.claude/commands/discord-ops.md.example) (copy to `discord-ops.md`, gitignored)
 
 ## What this repo does not own
 

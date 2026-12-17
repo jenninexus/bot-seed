@@ -59,8 +59,15 @@ into `resources/assets.json`. Bots do not load CSS.
 | [voice-seed](https://github.com/jenninexus/voice-seed) | Route `botGreeter` / `agencyDiscordChat` |
 | [theme-designer](https://github.com/jenninexus/theme-designer) | Pick `--brand-accent` → `embedBar` |
 
-Open [`../bot-seed.code-workspace`](../bot-seed.code-workspace) if you cloned
-those next door. Missing sibling folders are fine — this seed runs alone.
+Copy [`../bot-seed.code-workspace.example`](../bot-seed.code-workspace.example)
+to `bot-seed.code-workspace` (gitignored) if you cloned those next door.
+Missing sibling folders are fine — this seed runs alone.
+
+## Agent setup (optional)
+
+`cp .claude/commands/discord-ops.md.example .claude/commands/discord-ops.md`
+then edit it for your server — see `AGENTS.md` § Agent-command setup for
+Codex / Cursor / OpenCode adapters (generated, never hand-edited).
 
 Do not add them as git submodules. Do not `@import` a private theme kit.
 

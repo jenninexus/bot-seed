@@ -9,7 +9,9 @@ desk URLs stay gitignored.
 |---------|------|
 | Pitch | `README.md` · `docs/PRODUCT.md` · `docs/GETTING-STARTED.md` |
 | Agent map | `AGENTS.md` |
-| Workspace | `bot-seed.code-workspace` (optional sibling folders) |
+| Workspace | `bot-seed.code-workspace.example` (copy → gitignored `bot-seed.code-workspace`; optional public siblings) |
+| Agent commands | `.claude/commands/*.md.example` (copy → gitignored `*.md`) |
+| Plans protocol | `Plans/README.md` only — working plans stay local |
 | Embed rules | `docs/STYLE-SPEC.md` |
 | Example tokens | `profiles/discord-bot.example.json` |
 | Example content | `content/greeting.md.example` |
